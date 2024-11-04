@@ -1,7 +1,7 @@
-This page is a template for final project related scheduling tasks
 
-## Helpful markdown links:
-[organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
+## Final Project Schedule
+
+This schedule outlines the milestones and tasks for the final project, using Buildroot on the Raspberry Pi 5 platform.
 
 ## Status Icons
 Please use these status icons for the status column:
@@ -10,16 +10,33 @@ Please use these status icons for the status column:
 
 :heavy_check_mark: Complete (Issue should contain detail about implementation, DoD in description should be up to date)
 
-:heavy_plus_sign: In Progress (Issue have up to date DoD, should contain detail about status)
+:heavy_plus_sign: In Progress (Issue has up-to-date DoD, should contain detail about status)
 
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
 ## Project Backlog
-| Target Milestone | Status             | Owner            | Issue Link       |
-| ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Dan              | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
-| Sprint 1     | :red_circle:       | Dan              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-| Sprint 1     | :x:                | Dan              | [DansAESDAwesomeApp initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
-| Sprint 2     | :red_circle:       | TBD              | [Add feature XYZ2 to DansAESDAwesomeApp](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4) |
-| Sprint 2     | :red_circle:       | TBD              | [DansAESDAwesomeApp Integration with project XYZ1 ](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
-| Sprint 3     | :red_circle:       | TBD              | [DansAESDAwesomeApp add feature XYZ3](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
+
+| Target Milestone | Status             | Owner  | Issue Link                                           |
+| ---------------- | ------------------ | ------ | ---------------------------------------------------- |
+| Week 1           | :heavy_check_mark: | Carlos | [Buildroot Environment and WiFi Setup](#)            |
+| Week 2           | :heavy_plus_sign:  | Carlos | [BCM2835 Library Integration and Sensor Setup](#)    |
+| Week 3           | :x:                | Carlos | [To Be Defined](#)                                   |
+| Week 4           | :x:                | Carlos | [To Be Defined](#)                                   |
+
+### Week 1: Buildroot Environment and WiFi Setup
+- **Goal**: Set up Buildroot for the Raspberry Pi 5, including initial WiFi configuration.
+- **Tasks**:
+  - Configure Buildroot with required packages, including networking tools (`wpa_supplicant`, `dhclient`).
+  - Develop and test an init script for automatic WiFi startup on boot.
+  - Verify WiFi connectivity on boot and troubleshoot any connectivity issues.
+
+### Week 2: BCM2835 Library Integration and Sensor Setup
+- **Goal**: Integrate the BCM2835 library to enable GPIO control for sensor usage.
+- **Tasks**:
+  - Download and add the BCM2835 library source code to the Buildroot overlay.
+  - Implement basic testing to ensure sensor communication via GPIO.
+  - Document initial setup and testing results.
+
+### Weeks 3 and 4
+- **Tasks and Goals**: To be defined based on progress and remaining requirements.
+
