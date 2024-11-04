@@ -18,7 +18,8 @@ Please use these status icons for the status column:
 
 | Target Milestone | Status             | Owner  | Issue Link                                           |
 | ---------------- | ------------------ | ------ | ---------------------------------------------------- |
-| Week 1           | :heavy_check_mark: | Carlos | [Buildroot Environment and WiFi Setup](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/1)            |
+| Week 1           | :heavy_check_mark: | Carlos | [Buildroot Setup](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/1)            |
+| Week 1           | :heavy_check_mark: | Carlos | [WiFi Setup](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/2)            |
 | Week 2           | :heavy_plus_sign:  | Carlos | [BCM2835 Library Integration and Sensor Setup](#)    |
 | Week 3           | :x:                | Carlos | [To Be Defined](#)                                   |
 | Week 4           | :x:                | Carlos | [To Be Defined](#)                                   |
