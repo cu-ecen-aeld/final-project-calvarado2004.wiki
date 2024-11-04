@@ -1,7 +1,35 @@
 # Overview
 This project aims to develop an embedded system on the Raspberry Pi 5 platform, using Buildroot as the build system. The project includes configuring WiFi for network connectivity and integrating a sensor, specifically utilizing the BCM2835 library for GPIO access. The goal is to create a system capable of real-time data acquisition and analysis from the sensor, providing a streamlined environment for low-level hardware interactions. This is a **standalone project** and will be completed individually.
 
-**Block Diagram:** (Add a diagram here illustrating Raspberry Pi 5 as the main platform, with WiFi and the sensor connected, depicting data flow and control between these components.)
+
+## Diagram
+
+                 +------------------+                                 +--------------------+
+                 |                  | WiFi Network                    |                    |
+                 |    WiFi Router   |<--------------------------------|   Raspberry Pi 5   |
+                 |                  |                                 |  (Running Buildroot)|
+                 +------------------+                                 |                    |
+                                                                      |  +----------------+ |
+                                                                      |  | GPIO Pins      | |
+                                                                      |  +--------+-------+ |
+                                                                      |           |         |
+                                                                      |           |         |
+                                                                      +-----------+---------+
+                                                                                  |
+                                                                                  |
+                                                                                  |
+                                                                                  |
+                                                                                  |
+                                                                                  |
+                                                                                  |
+                                                                         +--------+--------+
+                                                                         |                 |
+                                                                         |    Sensor       |
+                                                                         | (e.g., Temp/    |
+                                                                         |  Humidity)      |
+                                                                         |                 |
+                                                                         +-----------------+
+
 
 # Target Build System
 Buildroot is the selected build system for this project, as it allows custom configuration, lightweight build output, and ease of integrating external libraries like BCM2835 for sensor control.
