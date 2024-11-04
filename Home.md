@@ -36,8 +36,4 @@ The primary repository for Buildroot customization and project source code is ho
 The BCM2835 sensor driver code and any related application code will be located within the `base_external` directory of the repository.
 
 # Schedule Page
-Week 1: Setup Buildroot environment and configure WiFi for the Raspberry Pi 5, achieving automatic network connectivity at boot.
-
-Week 2: Integrate the BCM2835 library for GPIO-based sensor access, testing library functions and establishing basic sensor communication.
-
-Week 3: Implement data processing functionalities for real-time data captured from the sensor.
+Refer to [Schedule page](https://github.com/cu-ecen-aeld/final-project-calvarado2004/wiki/Schedule)
