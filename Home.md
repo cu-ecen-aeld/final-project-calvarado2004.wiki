@@ -1,45 +1,43 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+This project aims to develop an embedded system on the Raspberry Pi 5 platform, using Buildroot as the build system. The project includes configuring WiFi for network connectivity and integrating a sensor, specifically utilizing the BCM2835 library for GPIO access. The goal is to create a system capable of real-time data acquisition and analysis from the sensor, providing a streamlined environment for low-level hardware interactions. This is a **standalone project** and will be completed individually.
 
+**Block Diagram:** (Add a diagram here illustrating Raspberry Pi 5 as the main platform, with WiFi and the sensor connected, depicting data flow and control between these components.)
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+Buildroot is the selected build system for this project, as it allows custom configuration, lightweight build output, and ease of integrating external libraries like BCM2835 for sensor control.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+The project utilizes a Raspberry Pi 5, chosen for its compatibility with Buildroot and sufficient performance for handling WiFi and sensor data processing. The platform will be set up with networking capabilities via WiFi, configured in the initial project phase.
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+Refer to the Raspberry Pi documentation for additional details on hardware setup: [Raspberry Pi Documentation](https://www.raspberrypi.com/documentation/)
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+In addition to Buildroot, this project integrates:
+- **BCM2835 Library**: A library providing low-level GPIO access for the Raspberry Pi. The source code has been downloaded and will be integrated in the upcoming project phase.
+- **dhclient**: Used for DHCP configuration in WiFi setup on the Buildroot system.
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
-
+The project builds upon concepts from previous assignments, including:
+- Buildroot configuration and customization.
+- Networking utilities, specifically WiFi setup, using `dhclient` as the DHCP client.
+  
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+This project explores new content including:
+- Integration and setup of the BCM2835 library for sensor access.
+- WiFi configuration within Buildroot, automating network setup via init scripts.
+- Real-time data acquisition and processing from GPIO-interfaced sensors.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+No shared material from previous semesters is utilized in this project.
 
 # Source Code Organization
-TBD: Modify the content below:
+The primary repository for Buildroot customization and project source code is hosted at [Project Repository - TBD].
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+The BCM2835 sensor driver code and any related application code will be located within the `base_external` directory of the repository.
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+Week 1: Setup Buildroot environment and configure WiFi for the Raspberry Pi 5, achieving automatic network connectivity at boot.
+
+Week 2: Integrate the BCM2835 library for GPIO-based sensor access, testing library functions and establishing basic sensor communication.
+
+Week 3: Implement data processing functionalities for real-time data captured from the sensor.
