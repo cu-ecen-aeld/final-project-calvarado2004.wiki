@@ -4,31 +4,34 @@ This project aims to develop an embedded system on the Raspberry Pi 5 platform, 
 
 ## Diagram
 
-                 +------------------+                                 +--------------------+
-                 |                  | WiFi Network                    |                    |
-                 |    WiFi Router   |<--------------------------------|   Raspberry Pi 5   |
-                 |                  |                                 |  (Running Buildroot)|
-                 +------------------+                                 |                    |
-                                                                      |  +----------------+ |
-                                                                      |  | GPIO Pins      | |
-                                                                      |  +--------+-------+ |
-                                                                      |           |         |
-                                                                      |           |         |
-                                                                      +-----------+---------+
-                                                                                  |
-                                                                                  |
-                                                                                  |
-                                                                                  |
-                                                                                  |
-                                                                                  |
-                                                                                  |
-                                                                         +--------+--------+
-                                                                         |                 |
-                                                                         |    Sensor       |
-                                                                         | (e.g., Temp/    |
-                                                                         |  Humidity)      |
-                                                                         |                 |
-                                                                         +-----------------+
+
+         +------------------+                                 +--------------------+
+         |                  | WiFi Network                    |                    |
+         |    WiFi Router   |<--------------------------------|   Raspberry Pi 5   |
+         |                  |                                 |  (Running Buildroot)|
+         +------------------+                                 |                    |
+                                                              |  +----------------+ |
+                                                              |  | GPIO Pins      | |
+                                                              |  +--------+-------+ |
+                                                              |           |         |
+                                                              |           |         |
+                                                              |   BMC2835 Driver    |
+                                                              +-----------+---------+
+                                                                          |
+                                                                          |
+                                                                          |
+                                                                          |
+                                                                          |
+                                                                          |
+                                                                          |
+                                                                 +--------+--------+
+                                                                 |                 |
+                                                                 |    BME280       |
+                                                                 |   Sensor        |
+                                                                 | (Temp/Humidity/ |
+                                                                 |  Pressure)      |
+                                                                 |                 |
+                                                                 +-----------------+
 
 
 # Target Build System
