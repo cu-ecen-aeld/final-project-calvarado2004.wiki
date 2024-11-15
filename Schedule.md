@@ -20,7 +20,10 @@ Please use these status icons for the status column:
 | ---------------- | ------------------ | ------ | ---------------------------------------------------- |
 | Week 1           | :heavy_check_mark: | Carlos | [Buildroot Setup](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/1)            |
 | Week 1           | :heavy_check_mark: | Carlos | [WiFi Setup](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/2)            |
-| Week 2           | :heavy_plus_sign:  | Carlos | [BCM2835 Library Integration and Sensor Setup](#)    |
+| Week 2           | :heavy_check_mark: | Carlos | [Setup bme2835 driver into buildroot](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/3)    |
+| Week 2           | :heavy_check_mark: | Carlos | [Setup overlay bme280 device](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/4)    |
+| Week 2           | :heavy_check_mark:  | Carlos | [Write a user space program to print sensor data](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/5)    |
+| Week 2           | :heavy_check_mark:  | Carlos | [Ensure driver, device starts automatically](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/6)    |
 | Week 3           | :x:                | Carlos | [To Be Defined](#)                                   |
 | Week 4           | :x:                | Carlos | [To Be Defined](#)                                   |
 
