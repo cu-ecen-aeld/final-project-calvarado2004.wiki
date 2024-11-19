@@ -1,22 +1,31 @@
 # Overview
-This project aims to develop an embedded system on the Raspberry Pi 5 platform, using Buildroot as the build system. The project includes configuring WiFi for network connectivity and integrating a sensor, specifically utilizing the BCM2835 library for GPIO access. The goal is to create a system capable of real-time data acquisition and analysis from the sensor, providing a streamlined environment for low-level hardware interactions. This is a **standalone project** and will be completed individually.
+* This project aims to develop an embedded system on the Raspberry Pi 5 platform, using Buildroot as the build system. 
+* The project includes configuring WiFi for network connectivity and integrating a sensor, specifically utilizing the BCM2835 library for GPIO access. 
+* The system will feature a custom kernel space driver using I2C headers and IOCTL to communicate with a BME280 sensor for temperature, humidity, and pressure readings, as well as a user-space program for real-time data acquisition and analysis. 
+
+***
+This is a standalone project and will be completed individually.
 
 
-## Diagram
+
+## Project Diagram
 
 
-         +------------------+                                 +--------------------+
-         |                  | WiFi Network                    |                    |
-         |    WiFi Router   |<--------------------------------|   Raspberry Pi 5   |
-         |                  |                                 |  (Running Buildroot)|
-         +------------------+                                 |                    |
-                                                              |  +----------------+ |
-                                                              |  | GPIO Pins      | |
-                                                              |  +--------+-------+ |
-                                                              |           |         |
-                                                              |           |         |
-                                                              |   BMC2835 Driver    |
-                                                              +-----------+---------+
+         +------------------+                                 +----------------------+
+         |                  | WiFi Network                    |                      |
+         |    WiFi Router   |<--------------------------------|   Raspberry Pi 5     |
+         |                  |                                 |  (Running Buildroot) |
+         +------------------+                                 |                      |
+                                                              |  +----------------+  |
+                                                              |  | User-Space     |  |
+                                                              |  | Program        |  |
+                                                              |  | (bme_sensor)   |  |
+                                                              |  +--------+-------+  |
+                                                              |           |          |
+                                                              |    Custom Kernel     |
+                                                              |    Space Driver      |
+                                                              | (using I2C & IOCTL)  |
+                                                              +-----------+----------+
                                                                           |
                                                                           |
                                                                           |
@@ -24,14 +33,21 @@ This project aims to develop an embedded system on the Raspberry Pi 5 platform, 
                                                                           |
                                                                           |
                                                                           |
-                                                                 +--------+--------+
-                                                                 |                 |
-                                                                 |    BME280       |
-                                                                 |   Sensor        |
-                                                                 | (Temp/Humidity/ |
-                                                                 |  Pressure)      |
-                                                                 |                 |
-                                                                 +-----------------+
+                                                              +-----------+-----------+
+                                                              |                       |
+                                                              |      GPIO/I2C Pins    |
+                                                              +-----------+-----------+
+                                                                          |
+                                                                          |
+                                                                          |
+                                                              +-----------+-----------+
+                                                              |                       |
+                                                              |        BME280         |
+                                                              |       Sensor          |
+                                                              |   (Temp/Humidity/     |
+                                                              |     Pressure)         |
+                                                              |                       |
+                                                              +-----------------------+
 
 
 # Target Build System
@@ -54,9 +70,13 @@ The project builds upon concepts from previous assignments, including:
   
 # New Content
 This project explores new content including:
-- Integration and setup of the BCM2835 library for sensor access.
-- WiFi configuration within Buildroot, automating network setup via init scripts.
-- Real-time data acquisition and processing from GPIO-interfaced sensors.
+
+* Development of a custom kernel space driver using I2C headers and IOCTL for BME280 sensor communication.
+* Creation of a user-space program (bme_sensor) to interact with the kernel space driver.
+* Integration and setup of the BCM2835 library for sensor access.
+* WiFi configuration within Buildroot, automating network setup via init scripts.
+* Real-time data acquisition and processing from GPIO/I2C-interfaced sensors.
+
 
 # Shared Material
 No shared material from previous semesters is utilized in this project.
