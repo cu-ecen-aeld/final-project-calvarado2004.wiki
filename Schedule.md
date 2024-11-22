@@ -24,8 +24,13 @@ Please use these status icons for the status column:
 | Week 2           | :heavy_check_mark: | Carlos | [Setup overlay bme280 device](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/4)    |
 | Week 2           | :heavy_check_mark:  | Carlos | [Write a user space program to print sensor data](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/5)    |
 | Week 2           | :heavy_check_mark:  | Carlos | [Ensure driver, device starts automatically](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/6)    |
-| Week 3           | :x:                | Carlos | [To Be Defined](#)                                   |
-| Week 4           | :x:                | Carlos | [To Be Defined](#)                                   |
+| Week 3           | :heavy_check_mark:                | Carlos | [Create a branch for making a custom bme280 driver, separate sensor and driver code from final project](https://github.com/cu-ecen-aeld/final-project-calvarado2004/tree/bme280-driver)                                   |
+| Week 3           | :heavy_check_mark:                | Carlos | [Create a custom driver for bme280 sensor](https://github.com/calvarado2004/bme280-driver)                                   |
+| Week 3           | :heavy_check_mark:                | Carlos | [Create a user space app with IOCTL for bme280 sensor](https://github.com/calvarado2004/bme280-sensor)                                   |
+| Week 3           | :heavy_check_mark:                | Carlos | [Fix humidity on driver/app!!](https://github.com/calvarado2004/bme280-driver/blob/main/bme_driver.c)                                   |
+| Week 4           | :heavy_plus_sign:                | Carlos | [Create a Grafana and Prometheus external servers](#)                                   |
+| Week 4           | :heavy_plus_sign:                | Carlos | [Expose through internet as Prometheus metrics sensor data](#)                                   |
+| Week 4           | :heavy_plus_sign:                | Carlos | [Make Grafana dashboards to display the sensor data](#)                                   |
 
 ### Week 1: Buildroot Environment and WiFi Setup
 - **Goal**: Set up Buildroot for the Raspberry Pi 5, including initial WiFi configuration.
@@ -41,6 +46,24 @@ Please use these status icons for the status column:
   - Implement basic testing to ensure sensor communication via GPIO.
   - Document initial setup and testing results.
 
-### Weeks 3 and 4
-- **Tasks and Goals**: To be defined based on progress and remaining requirements.
+### Week 3: Custom Driver Development and User-Space Application
+
+- **Goal**: Develop a custom BME280 driver and user-space application for data interaction using IOCTL.
+- **Tasks**:
+  - Create a dedicated branch to organize the custom driver development ([bme280-driver branch](https://github.com/cu-ecen-aeld/final-project-calvarado2004/tree/bme280-driver)).
+  - Develop a kernel-space driver for the BME280 sensor with IOCTL interface ([BME280 Driver Repository](https://github.com/calvarado2004/bme280-driver)).
+  - Write a user-space application to interact with the driver and retrieve sensor data ([BME280 Sensor App Repository](https://github.com/calvarado2004/bme280-sensor)).
+  - Fix and validate accurate humidity readings in both the driver and the user-space application ([Fix in bme_driver.c](https://github.com/calvarado2004/bme280-driver/blob/main/bme_driver.c)).
+  - Verify driver functionality and ensure it works seamlessly with Buildroot setup.
+
+### Week 4: Metrics Visualization and Dashboard Setup
+
+- **Goal**: Enable external monitoring and visualization of sensor data using Grafana and Prometheus.
+- **Tasks**:
+  - Set up external Prometheus and Grafana servers to monitor sensor data (*In Progress*).
+  - Expose sensor data over the internet as Prometheus-compatible metrics (*In Progress*).
+  - Design Grafana dashboards to display temperature, humidity, and pressure readings (*In Progress*).
+  - Test integration between Prometheus, Grafana, and the sensor data feed to ensure real-time updates and accurate metrics.
+
+> **Note**: Week 4 tasks are still ongoing, with a focus on completing setup, integration, and dashboard design in the next phase.
 
