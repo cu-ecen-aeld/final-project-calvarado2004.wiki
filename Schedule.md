@@ -31,6 +31,7 @@ Please use these status icons for the status column:
 | Week 4           | :heavy_plus_sign:                | Carlos | [Create a Grafana and Prometheus external servers](#)                                   |
 | Week 4           | :heavy_plus_sign:                | Carlos | [Expose through internet as Prometheus metrics sensor data](#)                                   |
 | Week 4           | :heavy_plus_sign:                | Carlos | [Make Grafana dashboards to display the sensor data](#)                                   |
+| Week 4           | :heavy_plus_sign:                | Carlos | [Improve logging and daemon mode on bme_sensor program](#)                                   |
 
 ### Week 1: Buildroot Environment and WiFi Setup
 - **Goal**: Set up Buildroot for the Raspberry Pi 5, including initial WiFi configuration.
