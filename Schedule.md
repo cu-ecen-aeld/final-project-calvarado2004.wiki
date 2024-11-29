@@ -65,6 +65,7 @@ Please use these status icons for the status column:
   - Expose sensor data over the internet as Prometheus-compatible metrics (*In Progress*).
   - Design Grafana dashboards to display temperature, humidity, and pressure readings (*In Progress*).
   - Test integration between Prometheus, Grafana, and the sensor data feed to ensure real-time updates and accurate metrics.
+  - Improve logs and daemon mode on bme_sensor program.
 
 > **Note**: Week 4 tasks are still ongoing, with a focus on completing setup, integration, and dashboard design in the next phase.
 
