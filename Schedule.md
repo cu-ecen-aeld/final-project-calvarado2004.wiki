@@ -30,7 +30,7 @@ Please use these status icons for the status column:
 | Week 3           | :heavy_check_mark:                | Carlos | [Fix humidity on driver/app!!](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/9)                                   |
 | Week 4           | :heavy_check_mark:                | Carlos | [Create a Grafana and Prometheus external servers](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/11)                                   |
 | Week 4           | :heavy_plus_sign:                | Carlos | [Expose through internet as Prometheus metrics sensor data](#)                                   |
-| Week 4           | :heavy_plus_sign:                | Carlos | [Make Grafana dashboards to display the sensor data](#)                                   |
+| Week 4           | :heavy_check_mark:                | Carlos | [Make Grafana dashboards to display the sensor data](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/12)                                   |
 | Week 4           | :heavy_plus_sign:                | Carlos | [Improve logging and daemon mode on bme_sensor program](#)                                   |
 
 ### Week 1: Buildroot Environment and WiFi Setup
