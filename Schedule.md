@@ -31,7 +31,7 @@ Please use these status icons for the status column:
 | Week 4           | :heavy_check_mark:                | Carlos | [Create a Grafana and Prometheus external servers](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/11)                                   |
 | Week 4           | :heavy_check_mark:                | Carlos | [Expose through internet as Prometheus metrics sensor data](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/14)                                   |
 | Week 4           | :heavy_check_mark:                | Carlos | [Make Grafana dashboards to display the sensor data](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/12)                                   |
-| Week 4           | :heavy_plus_sign:                | Carlos | [Improve logging and daemon mode on bme_sensor program](#)                                   |
+| Week 4           | :heavy_check_mark:                | Carlos | [Improve logging and daemon mode on bme_sensor program](https://github.com/cu-ecen-aeld/final-project-calvarado2004/issues/13)                                   |
 
 ### Week 1: Buildroot Environment and WiFi Setup
 - **Goal**: Set up Buildroot for the Raspberry Pi 5, including initial WiFi configuration.
