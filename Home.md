@@ -15,7 +15,7 @@ This is a standalone project and will be completed individually.
 
 
 # Target Build System
-Buildroot is the selected build system for this project, as it allows custom configuration, lightweight build output, and ease of integrating external libraries like BCM2835 for sensor control.
+Buildroot is the selected build system for this project, as it allows custom configuration, lightweight build output, and ease of integrating external libraries like IC2 for sensor control.
 
 # Hardware Platform
 The project utilizes a Raspberry Pi 5, chosen for its compatibility with Buildroot and sufficient performance for handling WiFi and sensor data processing. The platform will be set up with networking capabilities via WiFi, configured in the initial project phase.
@@ -28,7 +28,7 @@ Humidity sensor BME280 technical information [BME280](https://www.bosch-sensorte
 
 # Open Source Projects Used
 In addition to Buildroot, this project integrates:
-- **BCM2835 Library**: A library providing low-level GPIO access for the Raspberry Pi. The source code has been downloaded and will be integrated in the upcoming project phase.
+- **IC2 Library**: A library providing low-level GPIO access for the Raspberry Pi. The source code has been downloaded and will be integrated in the upcoming project phase.
 - **dhclient**: Used for DHCP configuration in WiFi setup on the Buildroot system.
 
 ## External Repositories
