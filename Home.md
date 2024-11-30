@@ -66,7 +66,7 @@ This project explores new content including:
 No shared material from previous semesters is utilized in this project.
 
 # Source Code Organization
-The primary repository for Buildroot customization and project source code is hosted at [Project Repository - TBD].
+The primary repository for Buildroot customization and project source code is hosted at [Project Repository](https://github.com/cu-ecen-aeld/final-project-calvarado2004).
 
 The BME280 sensor driver code and any related application code will be located within the `base_external` directory of the repository.
 
