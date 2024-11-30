@@ -61,9 +61,9 @@ Please use these status icons for the status column:
 
 - **Goal**: Enable external monitoring and visualization of sensor data using Grafana and Prometheus.
 - **Tasks**:
-  - Set up external Prometheus and Grafana servers to monitor sensor data (*In Progress*).
-  - Expose sensor data over the internet as Prometheus-compatible metrics (*In Progress*).
-  - Design Grafana dashboards to display temperature, humidity, and pressure readings (*In Progress*).
+  - Set up external Prometheus and Grafana servers to monitor sensor data ([Done](https://github.com/calvarado2004/bme280-prometheus)).
+  - Expose sensor data over the internet as Prometheus-compatible metrics ([Done](https://github.com/calvarado2004/bme280-sensor)).
+  - Design Grafana dashboards to display temperature, humidity, and pressure readings ([Done](https://github.com/calvarado2004/bme280-prometheus)).
   - Test integration between Prometheus, Grafana, and the sensor data feed to ensure real-time updates and accurate metrics.
   - Improve logs and daemon mode on bme_sensor program.
 
