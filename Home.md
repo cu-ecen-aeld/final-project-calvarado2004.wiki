@@ -26,6 +26,17 @@ In addition to Buildroot, this project integrates:
 - **BCM2835 Library**: A library providing low-level GPIO access for the Raspberry Pi. The source code has been downloaded and will be integrated in the upcoming project phase.
 - **dhclient**: Used for DHCP configuration in WiFi setup on the Buildroot system.
 
+## External Repositories
+
+This project uses the following external repositories:
+
+- **BME280 Driver**: Custom kernel space driver that uses I2C headers and IOCTL for communication with the BME280 sensor.
+  - Repository: [BME280 Driver](https://github.com/calvarado2004/bme280-driver)
+  - Commit: `37e88e4`
+- **BME280 Sensor User-Space Program**: User-space program for reading temperature, humidity, and pressure data from the BME280 sensor.
+  - Repository: [BME280 Sensor](https://github.com/calvarado2004/bme280-sensor)
+  - Commit: `f074d17`
+
 # Previously Discussed Content
 The project builds upon concepts from previous assignments, including:
 - Buildroot configuration and customization.
