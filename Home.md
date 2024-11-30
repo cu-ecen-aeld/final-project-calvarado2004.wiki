@@ -38,7 +38,7 @@ This project uses the following external repositories:
   - Commit: `f074d17`
 - **Prometheus and Grafana services**: Podman-compose containers to scrape bme280 metrics. 
   - Repository: [Prometheus and Grafana](https://github.com/calvarado2004/bme280-prometheus)
-  - Commit: `3c9403e`
+  - Commit: `5c91084`
 
 # Previously Discussed Content
 The project builds upon concepts from previous assignments, including:
