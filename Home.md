@@ -36,6 +36,9 @@ This project uses the following external repositories:
 - **BME280 Sensor User-Space Program**: User-space program for reading temperature, humidity, and pressure data from the BME280 sensor.
   - Repository: [BME280 Sensor](https://github.com/calvarado2004/bme280-sensor)
   - Commit: `f074d17`
+- **Prometheus and Grafana services**: Podman-compose containers to scrape bme280 metrics. 
+  - Repository: [Prometheus and Grafana](https://github.com/calvarado2004/bme280-prometheus)
+  - Commit: `3c9403e`
 
 # Previously Discussed Content
 The project builds upon concepts from previous assignments, including:
