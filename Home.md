@@ -1,6 +1,7 @@
 # Overview
 * This project aims to develop an embedded system on the Raspberry Pi 5 platform, using Buildroot as the build system. 
-* The project includes configuring WiFi for network connectivity and integrating a sensor, specifically utilizing the BCM2835 library for GPIO access. 
+* The project includes configuring WiFi for network connectivity and integrating a sensor, specifically utilizing the I2C library for GPIO access. 
+* Custom Kernel Driver using I2C headers and IOCTL to handle Bosch BME280 sensor.
 * The system will feature a custom kernel space driver using I2C headers and IOCTL to communicate with a BME280 sensor for temperature, humidity, and pressure readings, as well as a user-space program for real-time data acquisition and analysis. 
 * The sensor metrics are exposed via HTTP and visualized using Prometheus and Grafana.
 
