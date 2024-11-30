@@ -21,6 +21,10 @@ The project utilizes a Raspberry Pi 5, chosen for its compatibility with Buildro
 
 Refer to the Raspberry Pi documentation for additional details on hardware setup: [Raspberry Pi Documentation](https://www.raspberrypi.com/documentation/)
 
+# Bosch BME280 Sensor Technical data sheet
+
+Humidity sensor BME280 technical information [BME280](https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/)
+
 # Open Source Projects Used
 In addition to Buildroot, this project integrates:
 - **BCM2835 Library**: A library providing low-level GPIO access for the Raspberry Pi. The source code has been downloaded and will be integrated in the upcoming project phase.
