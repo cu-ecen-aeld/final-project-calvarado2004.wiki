@@ -1,7 +1,9 @@
 # Overview
 This page provide's an overview of Carlos Alvarado Martinez contribution to the AESD Final Project
 
-Video Outline
+Video Outline 
+
+https://youtu.be/7T2EXK1Xflo 
 
 
 The video demonstrates:
